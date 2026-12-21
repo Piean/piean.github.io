@@ -78,17 +78,6 @@ body {
 }
 .ground svg { display: block; width: 100%; height: 100%; }
 
-/* ---------------- page chrome ---------------- */
-.home {
-  position: fixed; z-index: 30;
-  top: calc(13px + env(safe-area-inset-top, 0px));
-  left: calc(16px + env(safe-area-inset-left, 0px));
-  color: rgba(255,255,255,.6); text-decoration: none;
-  font-size: 13px; letter-spacing: .08em;
-  transition: color .25s ease;
-}
-.home:hover { color: var(--gold); }
-
 .stage {
   position: fixed; inset: 0; z-index: 2;
   display: flex; justify-content: center; align-items: stretch;
@@ -306,8 +295,6 @@ body {
     <ellipse cx="1200" cy="250" rx="250" ry="16" fill="#ffffff" opacity=".09" filter="url(#gBlur)"/>
   </svg>
 </div>
-
-<a class="home" href="../">← 返回主页</a>
 
 <main class="stage">
   <div class="scene" id="scene">
