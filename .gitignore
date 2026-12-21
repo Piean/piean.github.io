@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# Editors / IDEs
+.idea/
+.vscode/
+*.swp
+*~
+
+# Logs / temporary files
+*.log
+*.tmp
+*.bak
